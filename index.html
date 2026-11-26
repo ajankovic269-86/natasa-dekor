@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nataša Dekor | Toperi za torte i party program</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root { --primary: #d48c9e; --primary-dark: #b86f82; --gold: #c5a059; --bg: #fdf9fa; --text: #3a2e32; --muted: #7a686e; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        header { background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 15px rgba(0,0,0,0.04); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary-dark); text-decoration: none; }
+        .logo span { color: var(--gold); }
+        nav a { text-decoration: none; color: var(--text); margin-left: 20px; font-size: 0.9rem; font-weight: 500; }
+        .hero { text-align: center; padding: 70px 20px; background: linear-gradient(135deg, #fceef2 0%, #fdf9fa 50%, #f9f3e8 100%); border-bottom: 1px solid #f0e1e6; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero p { max-width: 600px; margin: 0 auto 25px; color: var(--muted); }
+        .hero-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+        .btn { display: inline-block; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 500; font-size: 0.92rem; color: #fff; }
+        .btn-ig { background: var(--primary); }
+        .btn-viber { background: #7360f2; }
+        .btn-wa { background: #25d366; }
+        section { padding: 60px 5%; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2rem; margin-bottom: 8px; }
+        .section-subtitle { text-align: center; color: var(--muted); margin-bottom: 35px; font-size: 0.95rem; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .card { background: #fff; border-radius: 16px; padding: 25px; text-align: center; border: 1px solid #f4eaed; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+        .gallery-item { background: #fff; border-radius: 14px; overflow: hidden; border: 1px solid #f4eaed; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; display: block; cursor: zoom-in; }
+        .gallery-info { padding: 12px; text-align: center; }
+        .gallery-info h4 { font-size: 0.92rem; margin-bottom: 6px; }
+        .order-link { font-size: 0.82rem; color: var(--primary-dark); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--primary); }
+        .lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(25,18,20,0.92); align-items: center; justify-content: center; padding: 15px; }
+        .lightbox img { max-width: 95%; max-height: 88vh; border-radius: 10px; }
+        .lightbox-close { position: absolute; top: 18px; right: 28px; color: #fff; font-size: 2.5rem; cursor: pointer; }
+        footer { background: #3a2e32; color: #f7eef0; text-align: center; padding: 45px 20px; margin-top: 40px; }
+        .social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .social-links a { color: #fff; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+        @media (max-width: 600px) { .hero h1 { font-size: 2rem; } nav { display: none; } .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } .gallery-item img { height: 180px; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Nataša <span>Dekor</span></a>
+    <nav>
+        <a href="#ponuda">Ponuda</a>
+        <a href="#galerija">Galerija radova</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Unikatni toperi i party program po vašoj želji</h1>
+    <p>Ručno rađena dekoracija za dečije rođendane, krštenja, punoletstva i posebne proslave.</p>
+    <div class="hero-buttons">
+        <a href="https://instagram.com" target="_blank" class="btn btn-ig">Instagram poruka</a>
+        <a href="viber://chat?number=%2B381600862378" class="btn btn-viber">Viber poruka</a>
+        <a href="https://wa.me" target="_blank" class="btn btn-wa">WhatsApp poruka</a>
+    </div>
+</div>
+
+<section id="ponuda">
+    <h2 class="section-title">Šta izrađujemo</h2>
+    <p class="section-subtitle">Sve od ideje do gotovog seta za vašu proslavu</p>
+    <div class="grid-3">
+        <div class="card"><h3>🎂 Toperi za torte</h3><p>Personalizovani toperi sa imenom, brojem ili omiljenim crtanim junacima.</p></div>
+        <div class="card"><h3>🥳 Tematski party setovi</h3><p>Čaše, tanjirići, kapice, slamčice i kutijice usklađeni sa temom rođendana.</p></div>
+        <div class="card"><h3>✨ Baneri i dekoracija</h3><p>Natpisi „Srećan rođendan“, toperi za mafine i detalji za slatki sto.</p></div>
+    </div>
+</section>
+
+<section id="galerija">
+    <h2 class="section-title">Galerija naših radova</h2>
+    <p class="section-subtitle">Kliknite na bilo koju sliku da je uvećate</p>
+    <div class="gallery-grid" id="galerija"></div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Uvećana slika">
+</div>
+
+<footer id="kontakt">
+    <h3>Nataša Dekor</h3>
+    <p>Poručivanje 5 do 7 dana unapred • Slanje brzom poštom širom Srbije</p>
+    <div class="social-links">
+        <a href="https://instagram.com" target="_blank" style="background: var(--primary);">Instagram: @natasa.dekor</a>
+        <a href="viber://chat?number=%2B381600862378" style="background: #7360f2;">Viber: 060/086-2378</a>
+        <a href="https://wa.me" target="_blank" style="background: #25d366;">WhatsApp: 060/086-2378</a>
+    </div>
+    <p style="margin-top: 25px; font-size: 0.8rem; opacity: 0.6;">© 2026 Nataša Dekor</p>
+</footer>
+
+<script>
+    const grid = document.querySelector('.gallery-grid');
+    for (let i = 1; i <= 25; i++) {
+        const broj = i < 10 ? '0' + i : i;
+        const src = "slike/'rad' (" + i + ").jpg";
+        grid.innerHTML += '<div class="gallery-item"><img src="' + src + '" onclick="otvori(this.src)"><div class="gallery-info"><h4>Model #' + broj + '</h4><a href="https://instagram.com" target="_blank" class="order-link">Poruči ovaj model →</a></div></div>';
+    }
+    function otvori(src) {
+        document.getElementById('lightbox-img').src = src;
+        document.getElementById('lightbox').style.display = 'flex';
+    }
+</script>
+
+</body>
+</html>
