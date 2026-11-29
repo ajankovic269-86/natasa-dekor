@@ -3,22 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nataša Dekor | Toperi za torte i party program</title>
+    <title>Nataša Dekor | Personalizovani toperi za torte i party program</title>
+    <meta name="description" content="Ručno rađeni personalizovani toperi za torte sa imenom, brojem i omiljenim crtanim junacima. Tematski party program, baneri i dekoracija za rođendane. Slanje brzom poštom širom Srbije.">
+    <meta name="keywords" content="toperi za torte, personalizovani toperi, toperi za rodjendan, party program, dekoracija za torte, Nataša Dekor, Plandište, Vršac, Srbija">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         :root { --primary: #d48c9e; --primary-dark: #b86f82; --gold: #c5a059; --bg: #fdf9fa; --text: #3a2e32; --muted: #7a686e; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
         h1, h2, h3 { font-family: 'Playfair Display', serif; }
         header { background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 15px rgba(0,0,0,0.04); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
         .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary-dark); text-decoration: none; }
         .logo span { color: var(--gold); }
-        nav a { text-decoration: none; color: var(--text); margin-left: 20px; font-size: 0.9rem; font-weight: 500; }
-        .hero { text-align: center; padding: 70px 20px; background: linear-gradient(135deg, #fceef2 0%, #fdf9fa 50%, #f9f3e8 100%); border-bottom: 1px solid #f0e1e6; }
-        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
-        .hero p { max-width: 600px; margin: 0 auto 25px; color: var(--muted); }
+        nav a { text-decoration: none; color: var(--text); margin-left: 20px; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+        nav a:hover { color: var(--primary-dark); }
+        .hero { text-align: center; padding: 80px 20px 70px; background: linear-gradient(135deg, #fceef2 0%, #fdf9fa 50%, #f9f3e8 100%); border-bottom: 1px solid #f0e1e6; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; line-height: 1.25; }
+        .hero p { max-width: 650px; margin: 0 auto 25px; color: var(--muted); }
         .hero-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
-        .btn { display: inline-block; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 500; font-size: 0.92rem; color: #fff; }
+        .btn { display: inline-block; padding: 12px 24px; border-radius: 30px; text-decoration: none; font-weight: 500; font-size: 0.92rem; color: #fff; transition: transform 0.2s; }
+        .btn:hover { transform: translateY(-2px); }
         .btn-ig { background: var(--primary); }
         .btn-viber { background: #7360f2; }
         .btn-wa { background: #25d366; }
@@ -33,6 +40,10 @@
         .gallery-info { padding: 12px; text-align: center; }
         .gallery-info h4 { font-size: 0.92rem; margin-bottom: 6px; }
         .order-link { font-size: 0.82rem; color: var(--primary-dark); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--primary); }
+        .faq-container { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+        .faq-item { background: #fff; border: 1px solid #f4eaed; border-radius: 12px; padding: 20px; }
+        .faq-item h3 { font-size: 1.1rem; margin-bottom: 6px; color: var(--primary-dark); }
+        .faq-item p { font-size: 0.92rem; color: var(--muted); }
         .lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(25,18,20,0.92); align-items: center; justify-content: center; padding: 15px; }
         .lightbox img { max-width: 95%; max-height: 88vh; border-radius: 10px; }
         .lightbox-close { position: absolute; top: 18px; right: 28px; color: #fff; font-size: 2.5rem; cursor: pointer; }
@@ -49,17 +60,18 @@
     <nav>
         <a href="#ponuda">Ponuda</a>
         <a href="#galerija">Galerija radova</a>
+        <a href="#pitanja">Česta pitanja</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
 </header>
 
 <div class="hero">
-    <h1>Unikatni toperi i party program po vašoj želji</h1>
-    <p>Ručno rađena dekoracija za dečije rođendane, krštenja, punoletstva i posebne proslave.</p>
+    <h1>Unikatni toperi za torte i party program po vašoj želji</h1>
+    <p>Ručno rađena personalizovana dekoracija za dečije rođendane, krštenja, punoletstva i posebne proslave. Izrada po temi i slanje brzom poštom širom Srbije.</p>
     <div class="hero-buttons">
-        <a href="https://instagram.com" target="_blank" class="btn btn-ig">Instagram poruka</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-ig">Instagram poruka</a>
         <a href="viber://chat?number=%2B381600862378" class="btn btn-viber">Viber poruka</a>
-        <a href="https://wa.me" target="_blank" class="btn btn-wa">WhatsApp poruka</a>
+        <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp poruka</a>
     </div>
 </div>
 
@@ -67,40 +79,61 @@
     <h2 class="section-title">Šta izrađujemo</h2>
     <p class="section-subtitle">Sve od ideje do gotovog seta za vašu proslavu</p>
     <div class="grid-3">
-        <div class="card"><h3>🎂 Toperi za torte</h3><p>Personalizovani toperi sa imenom, brojem ili omiljenim crtanim junacima.</p></div>
-        <div class="card"><h3>🥳 Tematski party setovi</h3><p>Čaše, tanjirići, kapice, slamčice i kutijice usklađeni sa temom rođendana.</p></div>
-        <div class="card"><h3>✨ Baneri i dekoracija</h3><p>Natpisi „Srećan rođendan“, toperi za mafine i detalji za slatki sto.</p></div>
+        <div class="card"><h3>🎂 Toperi za torte</h3><p>Personalizovani toperi za torte sa imenom, brojem ili omiljenim crtanim junacima vašeg deteta.</p></div>
+        <div class="card"><h3>🥳 Tematski party setovi</h3><p>Čaše, tanjirići, kapice, slamčice i kutijice za kokice potpuno usklađeni sa temom rođendana.</p></div>
+        <div class="card"><h3>✨ Baneri i dekoracija</h3><p>Natpisi „Srećan rođendan“, toperi za mafine i unikatni detalji za slatki sto.</p></div>
     </div>
 </section>
 
 <section id="galerija">
     <h2 class="section-title">Galerija naših radova</h2>
     <p class="section-subtitle">Kliknite na bilo koju sliku da je uvećate</p>
-    <div class="gallery-grid" id="galerija"></div>
+    <div class="gallery-grid" id="galerija-lista"></div>
+</section>
+
+<section id="pitanja">
+    <h2 class="section-title">Česta pitanja o poručivanju</h2>
+    <p class="section-subtitle">Sve što treba da znate pre porudžbine</p>
+    <div class="faq-container">
+        <div class="faq-item">
+            <h3>Kako se poručuju personalizovani toperi za torte?</h3>
+            <p>Dovoljno je da nam pošaljete poruku putem Instagrama, Vibera ili WhatsApp-a sa željenom temom, imenom, brojem godina i datumom proslave.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Koliko unapred je potrebno poručiti dekoraciju?</h3>
+            <p>Preporučujemo poručivanje 5 do 7 dana unapred kako bismo imali dovoljno vremena za dizajn, izradu i sigurnu isporuku.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Da li šaljete topere i party program van Plandišta i Vršca?</h3>
+            <p>Da! Svi toperi za torte i rođendanski setovi se pažljivo pakuju i šalju brzom poštom na teritoriji cele Srbije.</p>
+        </div>
+    </div>
 </section>
 
 <div class="lightbox" id="lightbox" onclick="this.style.display='none'">
     <span class="lightbox-close">&times;</span>
-    <img id="lightbox-img" src="" alt="Uvećana slika">
+    <img id="lightbox-img" src="" alt="Uvećana slika topera za tortu">
 </div>
 
 <footer id="kontakt">
-    <h3>Nataša Dekor</h3>
-    <p>Poručivanje 5 do 7 dana unapred • Slanje brzom poštom širom Srbije</p>
+    <h3>Nataša Dekor – Toperi za torte i party program</h3>
+    <p>Poručivanje 5 do 7 dana unapred • Plandište, Vršac i slanje brzom poštom širom Srbije</p>
     <div class="social-links">
-        <a href="https://instagram.com" target="_blank" style="background: var(--primary);">Instagram: @natasa.dekor</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" style="background: var(--primary);">Instagram: @natasa.dekor</a>
         <a href="viber://chat?number=%2B381600862378" style="background: #7360f2;">Viber: 060/086-2378</a>
-        <a href="https://wa.me" target="_blank" style="background: #25d366;">WhatsApp: 060/086-2378</a>
+        <a href="https://wa.me" target="_blank" rel="noopener" style="background: #25d366;">WhatsApp: 060/086-2378</a>
+
     </div>
-    <p style="margin-top: 25px; font-size: 0.8rem; opacity: 0.6;">© 2026 Nataša Dekor</p>
+    <p style="margin-top: 25px; font-size: 0.8rem; opacity: 0.6;">© 2026 Nataša Dekor | Personalizovani toperi za torte</p>
 </footer>
 
 <script>
-    const grid = document.querySelector('.gallery-grid');
+    const grid = document.getElementById('galerija-lista');
     for (let i = 1; i <= 25; i++) {
         const broj = i < 10 ? '0' + i : i;
         const src = "slike/'rad' (" + i + ").jpg";
-        grid.innerHTML += '<div class="gallery-item"><img src="' + src + '" onclick="otvori(this.src)"><div class="gallery-info"><h4>Model #' + broj + '</h4><a href="https://instagram.com" target="_blank" class="order-link">Poruči ovaj model →</a></div></div>';
+        const opis = "Personalizovani toper za tortu - Model #" + broj;
+        grid.innerHTML += '<div class="gallery-item"><img src="' + src + '" alt="' + opis + '" loading="lazy" onclick="otvori(this.src)"><div class="gallery-info"><h4>Toper za tortu #' + broj + '</h4><a href="https://instagram.com" target="_blank" rel="noopener" class="order-link">Poruči ovaj model →</a></div></div>';
     }
     function otvori(src) {
         document.getElementById('lightbox-img').src = src;
